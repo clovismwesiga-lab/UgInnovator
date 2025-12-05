@@ -1,1 +1,231 @@
-banner.png
+/* -------------------------
+   GLOBAL RESET & BASE STYLE
+--------------------------*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  line-height: 1.7;
+  background: #f9fafb;
+  color: #1a1a1a;
+  padding-bottom: 60px;
+}
+
+/* -------------------------
+   HEADER / NAVIGATION
+--------------------------*/
+header {
+  background: #0a0a23;
+  color: white;
+  padding: 20px 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header h1 {
+  font-size: 1.6rem;
+  font-weight: 700;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+nav a {
+  color: #d4d4ff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s ease-in-out;
+}
+
+nav a:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+/* -------------------------
+   HERO SECTION
+--------------------------*/
+.hero {
+  padding: 70px 5%;
+  background: linear-gradient(135deg, #2a2a72, #009ffd);
+  color: white;
+  text-align: center;
+}
+
+.hero h2 {
+  font-size: 2.3rem;
+  font-weight: 800;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  max-width: 700px;
+  margin: auto;
+  opacity: 0.95;
+}
+
+.hero .btn {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 12px 28px;
+  background: white;
+  color: #003a70;
+  border-radius: 6px;
+  font-weight: bold;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.hero .btn:hover {
+  background: #d6e8ff;
+}
+
+/* -------------------------
+   CONTENT SECTIONS
+--------------------------*/
+section {
+  padding: 60px 5%;
+}
+
+section h2 {
+  font-size: 1.9rem;
+  margin-bottom: 20px;
+  color: #0a0a23;
+  border-left: 6px solid #1e40af;
+  padding-left: 12px;
+}
+
+section p {
+  font-size: 1.05rem;
+  margin-bottom: 15px;
+}
+
+/* -------------------------
+   INNOVATION GRID
+--------------------------*/
+.innovation-grid {
+  display: grid;
+  gap: 25px;
+  margin-top: 25px;
+}
+
+.innovation-card {
+  padding: 25px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+  transition: 0.3s ease;
+}
+
+.innovation-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.12);
+}
+
+.innovation-card h3 {
+  color: #1e3a8a;
+  margin-bottom: 10px;
+  font-size: 1.3rem;
+  font-weight: 700;
+}
+
+/* -------------------------
+   ABOUT PAGE
+--------------------------*/
+.about-section {
+  background: #ffffff;
+  border-left: 5px solid #0a0a23;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.05);
+}
+
+/* -------------------------
+   CONTACT FORM
+--------------------------*/
+form {
+  max-width: 600px;
+  margin: auto;
+}
+
+form input,
+form textarea {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+  font-size: 1rem;
+}
+
+form textarea {
+  height: 160px;
+  resize: vertical;
+}
+
+form button {
+  padding: 12px 28px;
+  background: #1e3a8a;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+form button:hover {
+  background: #152c61;
+}
+
+/* -------------------------
+   FOOTER
+--------------------------*/
+footer {
+  background: #0a0a23;
+  color: white;
+  text-align: center;
+  padding: 25px;
+  margin-top: 60px;
+}
+
+footer p {
+  opacity: 0.8;
+  font-size: 0.95rem;
+}
+
+/* -------------------------
+   MOBILE RESPONSIVENESS
+--------------------------*/
+@media (max-width: 768px) {
+  nav ul {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .hero h2 {
+    font-size: 1.8rem;
+  }
+
+  section h2 {
+    font-size: 1.5rem;
+  }
+
+  .innovation-grid {
+    grid-template-columns: 1fr;
+  }
+}
